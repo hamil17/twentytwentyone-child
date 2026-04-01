@@ -1,0 +1,73 @@
+html body .site {
+    // Generación de clases para colores de fondo y texto
+    @each $color-name, $color-value in $colors {
+        .bg-#{$color-name} {
+            background-color: $color-value;
+        }
+        .color-#{$color-name} {
+            color: $color-value;
+        }
+    } 
+
+    // Generación de reglas @font-face automáticamente
+    @each $family, $descriptors in $fonts {
+        @each $name, $descriptor in $descriptors {
+            $src: map-get($descriptor, "src");
+            $style: if(map-has-key($descriptor, "style"), map-get($descriptor, "style"), normal);
+            @include font-face($name, $src, $style);
+        }
+    }
+
+    // Generación de clases para fuentes
+    @each $family, $descriptors in $fonts {
+        @each $name, $descriptor in $descriptors {
+            // .#{$family}-#{str-slice($name, str-length($family) + 2)} { // Ajuste en la generación del nombre de la clase
+            .font-#{$family}{ // Ajuste en la generación del nombre de la clase
+                @include apply-font($name);
+            }
+        }
+    }
+
+    // Generación de clases para border-radius
+    @each $radius in $radius-values {
+        .radius-#{$radius} {
+            @include radius($radius);
+            overflow: hidden;
+        }
+    }
+
+    // Generación de clases para box-shadow
+    @each $shadow in $shadow-values {
+        .shadow-#{$shadow} {
+            @include shadow($shadow);
+        }
+    }
+
+    // Generación de clases para gaps
+    @each $sizeKey, $sizeValue in $sizes {
+        .gap-#{$sizeKey} {
+            gap: $sizeValue!important;
+        }
+        .row-gap-#{$sizeKey} {
+            row-gap: $sizeValue!important;
+        }
+        .column-gap-#{$sizeKey} {
+            column-gap: $sizeValue!important;
+        }
+    }
+    @each $sizeKey, $sizeValue in $sizes {
+        @each $directionKey, $directionValue in $directions {
+            @if type-of($directionValue) == 'list' {
+                @each $property in $directionValue {
+                    .#{$directionKey}-#{$sizeKey} {
+                        #{$property}: $sizeValue;
+                    }
+                }
+            } @else {
+                .#{$directionKey}-#{$sizeKey} {
+                    #{$directionValue}: $sizeValue;
+                }
+            }
+        }
+    }
+}

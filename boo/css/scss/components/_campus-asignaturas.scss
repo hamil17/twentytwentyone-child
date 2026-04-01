@@ -1,0 +1,51 @@
+.s-campus-asignaturas{
+    background-color: rgba(0, 93, 130, 0.90);
+    .alignwide{
+        position: relative;
+    }
+    .swiper{
+        .swipper-container{
+            overflow: hidden;
+        }
+    }
+    .swiper_estudios_asignatura{
+        width: 90%;
+        .swiper-wrapper{
+            @include py(lg);
+            // justify-content: center;
+            // padding-left: 60px;
+            // padding-right: 60px;
+            .swiper-slide{
+                text-align: center;
+                margin: 0;
+                width: 110px;
+                img{
+                    filter: brightness(1);
+                }
+                p{
+                    color: $color-white;
+                }
+            }
+            // .first-slide{
+            //     margin-left: auto;
+            // }
+        
+            // .last-slide{
+            //     margin-right: auto;
+            // }
+        }
+        
+    }
+    .swiper-button-prev, .swiper-button-next{
+        width: 48px;
+        height: 48px;
+        @media screen and (max-width: calc($break-sm - 1px)) {
+            display: none;
+        }
+        &::after{
+            content: none;
+        }
+    }
+
+    
+}

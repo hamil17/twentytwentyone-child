@@ -1,0 +1,31 @@
+// .page, .page-template {
+//     #page{
+//         .s-cabecera{
+//             background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 65.3%, #000 93.89%), radial-gradient(347.54% 190.58% at -21.74% -9.94%, #94E7FF 0%, #000 31.94%, #000 60.91%, #2EF8A0 100%);
+//             min-height:304px;
+//             @include px("md");
+//             @include pt("xl");
+//             @include pb("5xl");
+//             display: flex;
+//             justify-content: flex-start;
+//             align-items: end;
+//             position: relative;
+//             z-index: 1;
+//             @media screen and (max-width:781px){
+//                 min-height:230px;
+//                 @include pb("xl");
+//             }
+//             @media (max-width: 440px) {
+//                 height: auto;
+//                 @include pt("5xl");
+//             }
+//             .wp-block-group__inner-container{
+//                 width: 100%;
+//                 margin-top: unset;
+//                 @media (max-width: 440px) {
+//                     padding: 0;
+//                 }
+//             }
+//         }
+//     }
+// }

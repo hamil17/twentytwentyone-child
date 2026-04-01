@@ -1,0 +1,40 @@
+.admision-hidden{
+    position: absolute;
+    left: -9999px;
+}
+
+.becas-ayudas-lista > div > div  {
+    border-bottom: 1px solid var(--border-dividers-color-split, rgba(33, 36, 39, 0.06));
+    margin: 0 !important;
+    max-width: 100% !important;
+    padding: 16px !important;
+}
+
+.becas-ayudas-doble-lista {
+    border: none !important;
+}
+
+.becas-ayudas-doble-lista-contenido{
+    margin: 0 !important;
+    max-width: 100% !important;
+    border-bottom: 1px solid var(--border-dividers-color-split, rgba(33, 36, 39, 0.06));
+    li{
+        padding-left: 64px;
+    }
+    li:last-child{
+        padding-bottom: 16px;
+    }
+}
+
+.becas-ayudas-tabla td{
+    border: none !important;
+}
+
+.secretaria{
+    width: 85%;
+    @media screen and (max-width: $break-md) {
+        width: 100%;
+    }
+}
+
+

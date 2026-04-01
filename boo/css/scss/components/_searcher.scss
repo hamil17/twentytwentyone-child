@@ -1,0 +1,91 @@
+.full-searcher{
+    position: relative;
+    max-width: 650px;
+    width: 100%;
+    margin: auto;
+}
+.searcher-banner{
+    overflow: visible;
+    z-index: 99;
+}
+.searcher {
+    .form-buscador{
+        background: $color-white;
+        display: flex;
+        @include p(xs);
+        @include radius(md);
+        width: fit-content;
+        margin: 0 auto;
+        input,select {
+            border: none!important;
+            outline: none!important;
+            margin: 0!important;
+        }
+        select{
+            @media (max-width:$break-md) {
+                display: none;
+            }
+        }
+    }
+    &__submit{
+        button{
+            @include radius(md);
+            border: 1px;
+            @include p(sm);
+            line-height: 0;
+        }
+    }
+    &__resultados-predictivos{
+        background-color: $color-white;
+        color:rgba(33,36,39,.88);
+        @include p(xl);
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 50%;
+        transform: translateX(-50%);
+        max-width: 650px;
+        width: 100%;
+        border-radius: 6px;
+        box-shadow: 0px 6px 16px 0px rgba(0, 0, 0, 0.08), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 9px 28px 8px rgba(0, 0, 0, 0.05);
+        z-index: 2;
+        &.show{
+            display: flex;
+            flex-direction: column;
+            @include gap(xs);
+        }
+        .link{
+            @include py(xs);
+            @include px(lg);
+            a{
+                padding: 0!important;
+            }
+        }
+        .sin-resultados{
+            p{
+                color:rgba(33,36,39,.88);
+            }
+        }
+        .resultado-header{
+            @include py(xs);
+            @include px(lg);
+            // @include mb(sm);
+            &:hover{
+                background-color: #F1F1F1;
+            }
+            a{
+                .titulo{
+                    color: $color-description;
+                }
+                .tags-container{
+                    justify-content: start;
+                }
+                &:hover{
+                    &, *{
+                        text-decoration: none!important;
+                    }
+                }
+            }
+        }
+    }
+}

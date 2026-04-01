@@ -1,0 +1,59 @@
+body {
+    // Alineación WP = Ninguna
+    .entry-content > *:not(.alignwide):not(.alignfull):not(.alignleft):not(.alignright):not(.wp-block-separator){
+        max-width: 800px;
+    }
+    .wp-block-columns.alignfull .wp-block-column p:not(.has-background, .p-spacing), 
+    .wp-block-columns.alignfull .wp-block-column h1:not(.has-background), 
+    .wp-block-columns.alignfull .wp-block-column h2:not(.has-background), 
+    .wp-block-columns.alignfull .wp-block-column h3:not(.has-background), 
+    .wp-block-columns.alignfull .wp-block-column h4:not(.has-background), 
+    .wp-block-columns.alignfull .wp-block-column h5:not(.has-background), 
+    .wp-block-columns.alignfull .wp-block-column h6:not(.has-background){
+        padding: 0;
+    }
+    .entry-content > .wp-block-columns,
+    .entry-header,
+    .entry-footer {
+        @include gap(xxl);
+        width: 100%;
+        padding-left: 24px;
+        padding-right: 24px;
+        @media (max-width: calc($max-width + 48px)) {
+            max-width: 100%;
+        }
+        @media (max-width: $break-xs) {
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        // Alineación WP = Ancho amplio
+        &.alignwide {
+            max-width: calc($max-width + 48px);
+        }
+        // Alineación WP = Ancho completo
+        &.alignfull {
+            max-width: 100%;
+        }
+    }
+    
+    
+    // REINICIO ESTILOS TEMA - ELEMENTO GRUPO
+    .wp-block-group {
+        &__inner-container {
+            max-width: 100%;
+            @include p(none);
+        }
+        // ESTILOS CUSTOM - ELEMENTO FILA
+        &.is-layout-flex {
+            display: flex;
+            @include gap(ms);
+            &:not(.is-nowrap) {
+                flex-wrap: wrap;
+            }
+
+            .wp-block-image, .wp-block-image figure, p {
+                @include m(none);
+            }
+        }
+    }
+}

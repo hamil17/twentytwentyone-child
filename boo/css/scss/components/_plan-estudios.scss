@@ -1,0 +1,23 @@
+.plan-estudios{
+    padding: 0!important;
+    &__container{
+        background-color: #F8F8F8;
+        table{
+            tr{
+                th{
+                    background-color: #f8f8f8;
+                    &:nth-child(2){
+                        width: 40%;
+                    }
+                }
+            }
+        }
+        .s-submenu{
+            @include px(ms);
+            .menu-tabs{
+                @include mb(none);
+                text-transform: uppercase;
+            }
+        }
+    }
+}

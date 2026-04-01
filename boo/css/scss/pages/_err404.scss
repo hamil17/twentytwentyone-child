@@ -1,0 +1,13 @@
+// .error404 {
+//     #Header_wrapper {
+//         display: none!important;
+//     }
+// }
+body.error404 {
+    main{
+        p{
+            @include fz(normal);
+        
+        }
+    }
+}

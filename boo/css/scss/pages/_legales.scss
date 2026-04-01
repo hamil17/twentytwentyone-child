@@ -1,0 +1,12 @@
+.page-id-x{
+    h2{
+        @include fz(h3);
+        font-weight: 700;
+    }
+    h3{
+        @include fz(h4);
+    }
+    h4{
+        @include fz(h5);
+    }
+}

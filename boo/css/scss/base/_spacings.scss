@@ -1,0 +1,34 @@
+// Declaración del mapa de spacings
+$sizes: (
+    "none": var(--spacing-none),
+    "xxs": var(--spacing-xxs),
+    "xs": var(--spacing-xs),
+    "sm": var(--spacing-sm),
+    "ms": var(--spacing-ms),
+    "md": var(--spacing-md),
+    "lg": var(--spacing-lg),
+    "xl": var(--spacing-xl),
+    "xxl": var(--spacing-xxl),
+    "xxxl": var(--spacing-xxxl),
+    "4xl": var(--spacing-4xl),
+    "5xl": var(--spacing-5xl),
+    "6xl": var(--spacing-6xl)
+);
+
+// Declaración del mapa de direcciones
+$directions: (
+    "p": "padding",
+    "py": ("padding-top", "padding-bottom"),
+    "px": ("padding-left", "padding-right"),
+    "pb": "padding-bottom",
+    "pt": "padding-top",
+    "pr": "padding-right",
+    "pl": "padding-left",
+    "m": "margin",
+    "my": ("margin-top", "margin-bottom"),
+    "mx": ("margin-left", "margin-right"),
+    "mb": "margin-bottom",
+    "mt": "margin-top",
+    "mr": "margin-right",
+    "ml": "margin-left"
+);

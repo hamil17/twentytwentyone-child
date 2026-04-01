@@ -1,0 +1,63 @@
+// ***************** Textos *****************
+  
+  // ------- mixin para tamaños de fuentes
+  @mixin fz($variacion) {
+    font-size: var(--fz-#{$variacion});
+  }
+  // ------- Clases fuentes
+  body{
+    .fz-s{
+      @include fz(s);
+    }
+    .fz-m{
+      @include fz(m);
+    }
+    .fz-d{
+      @include fz(d);
+    }
+    .fz-lg{
+      @include fz(lg);
+    }
+    .fz-xl{
+      @include fz(xl);
+    }
+    .fz-10xl{
+      @include fz(10xl);
+    }
+    h1, .fz-h1{
+      font-family: playfair;
+      @include fz(h1);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    h2, .fz-h2{
+      font-family: playfair;
+      @include fz(h2);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    h3, .fz-h3{
+      font-family: playfair;
+      @include fz(h3);
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    h4, .fz-h4{
+      font-family: playfair;
+      @include fz(h4);
+      line-height: 120%;
+      font-weight: 700;
+    }
+    h5, .fz-h5{
+      font-family: playfair;
+      @include fz(h5);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+    h6, .fz-h6{
+      font-family: playfair;
+      @include fz(h6);
+      line-height: 1.3;
+      font-weight: 700;
+    }
+  }

@@ -1,0 +1,62 @@
+.content-data{
+    &__container{
+        display: flex;
+        @media (max-width: $break-md) {
+            flex-direction: column;
+        }
+    }
+    &__item{
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: center;
+        flex: 1;
+        @media (min-width: calc($break-md + 1px)) {
+            min-height: 240px;
+        }
+        @media (max-width: $break-md) {
+            margin: 0 40px;
+            align-items: center;
+            text-align: center;
+        }
+        &:not(:first-child){
+            @media (max-width: $break-md) {
+                padding-top: 48px;
+            }
+            @media (min-width: calc($break-md + 1px)) {
+                padding-left: 40px;
+            }
+        }
+        &:not(:last-child){
+            @media (max-width: $break-md) {
+                padding-bottom: 48px;
+                border-bottom: 1px dashed rgba(140, 210, 219, 1);
+            }
+            @media (min-width: calc($break-md + 1px)) {
+                padding-right: 40px;
+                border-right: 1px dashed rgba(140, 210, 219, 1);
+            }
+        }
+        img{
+            width: fit-content;
+        }
+        p{
+            color: $color-white;
+        }
+    }
+    &__dato{
+        @include fz(xl);
+        display: flex;
+        flex-direction: column;
+        font-weight: 600;
+        strong{
+            @include fz(h1);
+            color: $color-white;
+            font-weight: 600;
+            line-height: 68px;
+        }
+    }
+    &__text{
+        @include fz(sm);
+    }
+}

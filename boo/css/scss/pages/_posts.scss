@@ -1,0 +1,157 @@
+.content-container {
+    display: flex;
+    @include gap(lg);
+    @media screen and (max-width: $break-sm) {
+        flex-direction: column-reverse;
+    }
+    .entry-content, .cards-grid {
+        flex: 3;
+        @include m(none);
+        & > * {
+            max-width: 100%!important;
+            &:not(:last-child) {
+                @include mb(lg);
+            }
+        }
+    }
+    .entry-content {
+        border-bottom: 1px dotted $color-grey-button;
+        @include pb(xl);
+    }
+    .categories-list {
+        flex: 1;
+    }
+}
+
+.single-post,
+.single-publicacion {
+    .content-container {
+        margin: auto;
+        max-width: calc($max-width + 48px);
+        @include py("4xl");
+        @include px(lg);
+    }
+}
+
+.single-publicacion {
+    .wp-block-columns {
+        &.alignwide {
+            max-width: calc($max-width + var(--spacing-lg) * 2);
+            @include px(lg);
+            @media (max-width: $break-xs) {
+                @include px(ms);
+            }
+        }
+    }
+}
+
+.posts-grid {
+    @include gap(lg);
+    @media screen and (min-width: calc($break-sm + 1px)) {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+    @media screen and (max-width: $break-sm) {
+        display: flex;
+        flex-direction: column;
+    }
+    .card {
+        @media screen and (min-width: calc($break-sm + 1px)) {
+            &:nth-child(1) {
+                grid-area: 1 / 1 / 4 / 2;
+            }
+            &:nth-child(2) {
+                grid-area: 1 / 2 / 2 / 3;
+            }
+            &:nth-child(3) {
+                grid-area: 2 / 2 / 3 / 3;
+            }
+            &:nth-child(4) {
+                grid-area: 3 / 2 / 4 / 3;
+            }
+        }
+
+        &--post {
+            &:first-child {
+                @include p(xl);
+                @media screen and (max-width: $break-md) {
+                    @include px(lg);
+                }
+                .card__img {
+                    @include mb(xl);
+                    figure {
+                        aspect-ratio: 3/2;
+                    }
+                }
+                .card__content {
+                    @include p(none);
+                }
+                .card__title {
+                    p{
+                        // height: 3lh;
+                        height: auto;
+                        line-height: 1.4;
+                        overflow: hidden;
+                        display: -webkit-box;
+                        -webkit-line-clamp: 3;
+                        line-clamp: 3;
+                        -webkit-box-orient: vertical;
+                    }
+                    * {
+                        @include fz(h4);
+                        @include max-lines(unset);
+                        @media screen and (max-width: $break-md) {
+                            @include max-lines(2);
+                        }
+                    }
+                }
+            }
+            &:not(:first-child) {
+                .card__container {
+                    display: flex;
+                    height: 100%;
+                }
+                .card__img, .card__content {
+                    width: 50%;
+                }
+                .card__img {
+                    @media screen and (max-width: $break-md) {
+                        width: 40%;
+                    }
+                    figure {
+                        aspect-ratio: unset;
+                        height: 100%;
+                        width: 100%;
+                    }
+                }
+                .card__content {
+                    @media screen and (max-width: $break-md) {
+                        width: 60%;
+                    }
+                    @media screen and (max-width: $break-md) {
+                        @include p(ms);
+                    }
+                }
+                .card__title {
+                    p{
+                        // height: 2lh;
+                        height: auto;
+                        line-height: 1.4;
+                        overflow: hidden;
+                        display: -webkit-box;
+                        -webkit-line-clamp: 2;
+                        line-clamp: 2;
+                        -webkit-box-orient: vertical;
+                    }
+                    * {
+                        @include fz(xl);
+                        @media screen and (max-width: $break-sm) {
+                            @include fz(normal);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

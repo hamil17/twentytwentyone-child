@@ -1,0 +1,53 @@
+{
+    "key": "group_679908b771988",
+    "title": "Contacto FP",
+    "fields": [
+        {
+            "key": "field_679908b774f1f",
+            "label": "Contacto",
+            "name": "contacto",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "fp-madrid": "FP Madrid",
+                "fp-castellon": "FP Castellón",
+                "fp-sevilla": "FP Sevilla",
+                "fp-valencia": "FP Valencia"
+            },
+            "default_value": "",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 1,
+            "layout": "vertical",
+            "save_other_choice": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/contacto-fp"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1740566187
+}

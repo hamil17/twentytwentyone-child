@@ -1,0 +1,90 @@
+// html {
+    body{
+        font-family: inter;
+        @include fz(normal);
+        .site {
+            a:focus:not(.wp-block-button__link):not(.wp-block-file__button) {
+                outline: none;
+                text-decoration: none;
+                img {
+                    outline: none;
+                    text-decoration: none;
+                }
+            }
+        }
+        .site-content {
+            font-family: inter;
+            * {
+                font-family: inter;
+            }
+        }
+        .fz-normal{
+            @include fz(normal);
+        }
+        .fz-sm{
+            @include fz(sm);
+        }
+        .fz-lg{
+            @include fz(lg);
+        }
+        .fz-xl{
+            @include fz(xl);
+        }
+        h1, .fz-h1{
+            @include fz(h1);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        h2, .fz-h2{
+            @include fz(h2);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        h3, .fz-h3{
+            @include fz(h3);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        h4, .fz-h4{
+            @include fz(h4);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        h5, .fz-h5{
+            @include fz(h5);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        h6, .fz-h6{
+            @include fz(h6);
+            line-height: 1.3;
+            font-weight: 600;
+        }
+        li, p, span, a, th, tr {
+            @include fz(normal);
+            line-height: 1.6;
+        }
+        li, p, span {
+            color: $color-menu-text;
+            // * {
+                // color: $color-menu-text;
+            // }
+        }
+        a, .has-background a,  a * {
+            color: $color-primary-6;
+            text-decoration: none;
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+        ul, ol {
+            list-style-position: inside;
+            padding-left: 12px;
+            // li {
+            //     &::marker {
+            //         margin-right: 2px;
+            //     }
+            // }
+        }
+    }
+// }

@@ -1,0 +1,30 @@
+<?php
+    if (!function_exists('render_estudiosSlider_relacionados')) {
+        function render_estudiosSlider_relacionados( $cursos){
+            // Generar HTML de la tarjeta
+            ob_start();
+            ?>
+            <div class="swiper swiper-estudios_relacionados swiper-initialized swiper-horizontal swiper-backface-hidden flechas-visibles">
+                <div class=" swiper-container swiper-container-estudios_relacionados slider-estudios __inner contenedor-grados-relacionados">
+                    <div class="swiper-wrapper">
+                        <?php foreach( $cursos as $degree ): ?>
+                            <div class="estudio-item swiper-slide __slide">
+                                <?= render_card_degrees($degree); ?>
+                            </div>
+                        <?php endforeach; wp_reset_postdata();?>
+                    </div>
+                </div>
+                <div class="mt-lg swiper-estudios__pagination swiper-estudios__pagination-estudios_relacionados"></div>
+                <div class="swiper-button-prev swiper-button-prev-estudios_relacionados swiper-button-prev-estudios swiper-estudios__button-prev">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="4" fill="#D1E6E8"></rect><rect x="48" y="48" width="48" height="48" rx="4" transform="rotate(-180 48 48)" fill="#D1E6E8"></rect><path d="M29.172 33.062C29.295 33.2159 29.3866 33.3925 29.4413 33.5818C29.4961 33.7711 29.5131 33.9693 29.4913 34.1652C29.4694 34.361 29.4093 34.5506 29.3142 34.7232C29.2191 34.8958 29.0909 35.0479 28.937 35.171C28.7831 35.294 28.6064 35.3856 28.4172 35.4404C28.2279 35.4951 28.0296 35.5121 27.8338 35.4903C27.638 35.4685 27.4483 35.4083 27.2758 35.3132C27.1032 35.2181 26.951 35.0899 26.828 34.936L29.172 33.062ZM20 24L18.828 24.938C18.6152 24.672 18.4993 24.3416 18.4993 24.001C18.4993 23.6604 18.6152 23.33 18.828 23.064L20 24ZM26.828 13.062C26.9496 12.904 27.1015 12.7719 27.2747 12.6733C27.448 12.5747 27.6392 12.5117 27.8371 12.4878C28.035 12.464 28.2357 12.4798 28.4274 12.5344C28.6191 12.589 28.7981 12.6813 28.9537 12.8058C29.1094 12.9304 29.2386 13.0847 29.3339 13.2598C29.4293 13.4349 29.4887 13.6272 29.5089 13.8255C29.529 14.0239 29.5094 14.2242 29.4512 14.4149C29.393 14.6055 29.2974 14.7827 29.17 14.936L26.828 13.062ZM26.828 34.936L18.828 24.938L21.17 23.062L29.17 33.062L26.828 34.936ZM18.828 23.064L26.828 13.062L29.172 14.936L21.172 24.936L18.828 23.064Z" fill="#007EA8"></path></svg>
+                </div>
+                <div class="swiper-button-next swiper-button-next-estudios_relacionados swiper-button-next-estudios swiper-estudios__button-next">
+                    <svg width="48" height="49" viewBox="0 0 48 49" fill="none" xmlns="http://www.w3.org/2000/svg"><rect y="0.0678711" width="48" height="48" rx="4" fill="#D1E6E8"></rect><path d="M18.828 15.0059C18.7049 14.852 18.6134 14.6753 18.5586 14.486C18.5038 14.2968 18.4868 14.0985 18.5087 13.9027C18.5305 13.7069 18.5907 13.5172 18.6858 13.3447C18.7809 13.1721 18.909 13.0199 19.063 12.8969C19.2169 12.7738 19.3935 12.6823 19.5828 12.6275C19.7721 12.5727 19.9703 12.5558 20.1661 12.5776C20.362 12.5994 20.5516 12.6596 20.7242 12.7547C20.8968 12.8498 21.0489 12.978 21.172 13.1319L18.828 15.0059ZM28 24.0679L29.172 23.1299C29.3847 23.3958 29.5006 23.7263 29.5006 24.0669C29.5006 24.4075 29.3847 24.7379 29.172 25.0039L28 24.0679ZM21.172 35.0059C21.0503 35.1638 20.8985 35.296 20.7252 35.3946C20.5519 35.4931 20.3608 35.5562 20.1629 35.5801C19.9649 35.6039 19.7643 35.5881 19.5725 35.5335C19.3808 35.4789 19.2019 35.3866 19.0462 35.262C18.8906 35.1375 18.7613 34.9832 18.666 34.8081C18.5707 34.633 18.5112 34.4407 18.4911 34.2423C18.4709 34.044 18.4905 33.8437 18.5487 33.653C18.6069 33.4623 18.7025 33.2852 18.83 33.1319L21.172 35.0059ZM21.172 13.1319L29.172 23.1299L26.83 25.0059L18.83 15.0059L21.172 13.1319ZM29.172 25.0039L21.172 35.0059L18.828 33.1319L26.828 23.1319L29.172 25.0039Z" fill="#007EA8"></path></svg>
+                </div>
+            </div>
+            <?php
+            return ob_get_clean();
+        }
+    }
+    
+?>

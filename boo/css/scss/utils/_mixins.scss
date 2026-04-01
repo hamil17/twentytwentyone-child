@@ -1,0 +1,270 @@
+// Generación de mixin para botones
+@mixin button-styles {
+    span, a, .wp-block-button__link, input[type="submit"] {
+        align-items: center;
+        background-color: $color-white!important;
+        border:1px solid $color-grey-button!important;
+        color: $color-black!important;
+        display: inline-flex;
+        font-size: 16px;
+        font-weight: 400;
+        @include gap(xs);
+        justify-content: center;
+        line-height: 1.6;
+        margin: 0;
+        min-height: 32px;
+        @include px(ms);
+        @include py(none);
+        position: relative;
+        @include radius(md);
+        @include shadow(button);
+        transition: all .3s ease-in-out;
+        width: auto;
+        &:hover, &:active, &:focus, &:focus-visible {
+            background-color: $color-white!important;
+            border-color: $color-grey-button!important;
+            color: $color-primary-5!important;
+        }
+    }
+    &.basic{
+        span, a, .wp-block-button__link, input[type="submit"] {
+            background-color: transparent!important;
+            border: 1px solid $color-white!important;
+            color:$color-white!important;
+            &:hover, &:active, &:focus, &:focus-visible {
+                border: 1px solid $color-primary-5!important;
+                color:$color-primary-5!important;
+            }
+        }
+    }
+    &.primary {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            background-color: $color-primary-6!important;
+            border:1px solid $color-primary-6;
+            color: $color-white!important;
+            span, a {
+                color: $color-white!important;
+            }
+            &:hover, &:active, &:focus, &:focus-visible {
+                border-color: $color-primary-5!important;
+                background-color: $color-primary-5!important;
+                color: $color-white!important;
+            }
+        }
+    }
+    &.dashed {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            border: 1px dashed $color-grey-button!important;
+            &:hover, &:active, &:focus, &:focus-visible {
+                border-color: $color-primary-5!important;
+            }
+        }
+    }
+    &.text {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            background-color: transparent!important;
+            border: 1px solid transparent!important;
+            box-shadow: none;
+            &:hover, &:active, &:focus, &:focus-visible {
+                background-color: $color-split!important;
+                border: 1px solid transparent!important;
+                color: $color-black!important;
+            }
+        }
+    }
+    &.link {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            background-color: transparent!important;
+            border: 1px solid transparent!important;
+            box-shadow: none;
+            color: $color-primary-6!important;
+            &:hover, &:active, &:focus, &:focus-visible {
+                border: 1px solid transparent!important;
+                background-color: transparent!important;
+                color: $color-primary-5!important;
+            }
+        }
+    }
+    &.small {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            min-height: 24px;
+            padding-right: 8px;
+            padding-left: 8px;
+        }
+    }
+    &.large {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            min-height: 48px;
+            font-size: 18px;
+        }
+    }
+    &.emphasis {
+        span, a, .wp-block-button__link, input[type="submit"] {
+            background-color: $color-white!important;
+            border: 1px solid $color-emphasis-6!important;
+            color: $color-emphasis-6!important;
+            &:hover, &:active, &:focus, &:focus-visible {
+                border-color: $color-emphasis-5!important;
+                color: $color-emphasis-5!important;
+            }
+        }
+        &.dashed {
+            span, a, .wp-block-button__link, input[type="submit"] {
+                border: 1px dashed $color-emphasis-6!important;
+                &:hover, &:active, &:focus, &:focus-visible {
+                    border-color: $color-emphasis-5!important;
+                }
+            }
+        }
+        &.text {
+            span, a, .wp-block-button__link, input[type="submit"] {
+                border: 1px solid transparent;
+                &:hover, &:active, &:focus, &:focus-visible {
+                    border: 1px solid transparent!important;
+                    color: $color-emphasis-5!important;
+                }
+            }
+        }
+        &.link {
+            span, a, .wp-block-button__link, input[type="submit"] {
+                background-color: transparent!important;
+                border: 1px solid transparent!important;
+                color: $color-emphasis-6!important;
+                &:hover, &:active, &:focus, &:focus-visible {
+                    background-color: transparent!important;
+                    border-color: transparent!important;
+                    color: $color-emphasis-5!important;
+                }
+            }
+        }
+        &.primary {
+            span, a, .wp-block-button__link, input[type="submit"] {
+                background-color: $color-emphasis-6!important;
+                border: 1px solid $color-emphasis-6!important;
+                color: $color-white!important;
+                &:hover, &:active, &:focus, &:focus-visible {
+                    background-color: $color-emphasis-5!important;
+                    border-color: $color-emphasis-5!important;
+                    color: $color-white!important;
+                }
+            }
+        }
+    }
+}
+
+// Creación de reglas @font-face
+@mixin font-face($font-family, $src, $style: normal) {
+    @font-face {
+        font-family: unquote($font-family);
+        font-style: $style;
+        font-weight: normal;
+        font-display: swap;
+        src: url($src) format("truetype");
+    }
+}
+
+// Aplicar la fuente
+@mixin apply-font($family) {
+    font-family: $family;
+}
+
+// Generación de mixin para border-radius
+@mixin radius($radius) {
+    border-radius: var(--radius-#{$radius});
+}
+
+// Generación de mixin para gaps
+@mixin gap($size) {
+    gap: map-get($sizes, $size);
+}
+@mixin row-gap($size) {
+    row-gap: map-get($sizes, $size);
+}
+@mixin column-gap($size) {
+    column-gap: map-get($sizes, $size);
+}
+
+// Generación de mixin para box-shadow
+@mixin shadow($shadow) {
+    box-shadow: var(--shadow-#{$shadow});
+}
+
+// Generación de mixin para paddings
+@mixin p($size) {
+    padding: map-get($sizes, $size);
+}
+@mixin px($size) {
+    padding-left: map-get($sizes, $size);
+    padding-right: map-get($sizes, $size);
+}
+@mixin py($size) {
+    padding-top: map-get($sizes, $size);
+    padding-bottom: map-get($sizes, $size);
+}
+@mixin pt($size) {
+    padding-top: map-get($sizes, $size);
+}
+@mixin pb($size) {
+    padding-bottom: map-get($sizes, $size);
+}
+@mixin pl($size) {
+    padding-left: map-get($sizes, $size);
+}
+@mixin pr($size) {
+    padding-right: map-get($sizes, $size);
+}
+
+// Generación de mixin para margins
+@mixin m($size) {
+    margin: map-get($sizes, $size);
+}
+@mixin mx($size) {
+    margin-left: map-get($sizes, $size);
+    margin-right: map-get($sizes, $size);
+}
+@mixin my($size) {
+    margin-top: map-get($sizes, $size);
+    margin-bottom: map-get($sizes, $size);
+}
+@mixin mt($size) {
+    margin-top: map-get($sizes, $size);
+}
+@mixin mb($size) {
+    margin-bottom: map-get($sizes, $size);
+}
+@mixin ml($size) {
+    margin-left: map-get($sizes, $size);
+}
+@mixin mr($size) {
+    margin-right: map-get($sizes, $size);
+}
+
+// Generación de mixin para fuentes
+@mixin fz($variacion) {
+    font-size: var(--fz-#{$variacion});
+}
+
+// Generación de mixin para limitar las líneas
+@mixin max-lines($lines) {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: $lines;
+            line-clamp: $lines; 
+    -webkit-box-orient: vertical;
+}
+
+// Generación de mixin para el scrollbar
+@mixin scrollbar{
+    &::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+    &::-webkit-scrollbar-track {
+        background:  rgba(171, 175, 175, 0.5);
+        border-radius: 30px;
+    }
+    &::-webkit-scrollbar-thumb {
+        background: $color-primary-1;
+        border-radius: 30px;
+    }
+}

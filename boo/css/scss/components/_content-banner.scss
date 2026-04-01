@@ -1,0 +1,66 @@
+.content-banner{
+    position: relative;
+    @include py(xxxl);
+    background-color: $color-primary-7;
+    &__bg{
+        background-color: $color-primary-7;
+        margin: 0!important;
+        z-index: 0;
+        img{
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            top: 0;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            max-height: none;
+            max-width: none;
+            object-fit: cover;
+            outline: none;
+        }
+    }
+    .overlay{
+        background: linear-gradient(0deg, rgba(0, 35, 54, 0.50) 0%, rgba(0, 35, 54, 0.50) 100%);
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: 0!important;
+        z-index: 1;
+    }
+    &__content{
+        display: flex;
+        flex-direction: column;
+        @include gap(lg);
+        text-align: center;
+        justify-content: center;
+        align-items: center;
+        max-width: 676px;
+        width: 100%;
+        padding: 0px 40px;
+        flex-shrink: 0;
+        margin: auto;
+        z-index: 2;
+        color: $color-white;
+    }
+    &__text-top, &__text{
+        color: $color-white;
+    }
+    &__text-top{
+        font-weight: 600;
+        @include fz(xl);
+    }
+    &__text{
+        @include fz(h3);
+    }
+    &__buttons{
+        @include gap(lg);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

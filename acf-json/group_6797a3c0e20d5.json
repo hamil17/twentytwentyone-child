@@ -1,0 +1,52 @@
+{
+    "key": "group_6797a3c0e20d5",
+    "title": "Secretaría FP",
+    "fields": [
+        {
+            "key": "field_6797a3d167a78",
+            "label": "Secretaría",
+            "name": "secretaria",
+            "aria-label": "",
+            "type": "radio",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "Madrid": "Madrid",
+                "Valencia y Castellón": "Valencia y Castellón",
+                "Sevilla": "Sevilla"
+            },
+            "default_value": "",
+            "return_format": "value",
+            "allow_null": 0,
+            "other_choice": 0,
+            "allow_in_bindings": 1,
+            "layout": "vertical",
+            "save_other_choice": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/secretaria-fp"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1740580848
+}

@@ -1,0 +1,59 @@
+:root{
+
+    // Tamaños de fuente
+    --fz-sm: 12px;
+    --fz-normal: 16px;
+    --fz-lg: 18px;
+    --fz-xl: 20px;
+    --fz-h1: clamp(2.75rem, calc(0.69rem + 4.29vw), 3.75rem); // 60-44
+    --fz-h2: clamp(1.75rem, calc(-0.31rem + 4.29vw), 2.75rem); // 44-28
+    --fz-h3: clamp(1.75rem, calc(0.72rem + 2.14vw), 2.25rem); // 36-28
+    --fz-h4: clamp(1.38rem, calc(0.6rem + 1.61vw), 1.75rem); // 28-22
+    --fz-h5: 22px;
+    --fz-h6: 20px;
+
+    // Valores de spacings
+    --spacing-none: 0;                                                      // 0
+    --spacing-xxs: 4px;                                                     // 4
+    --spacing-xs: 8px;                                                      // 8
+    --spacing-sm: 12px;                                                     // 12
+    --spacing-ms: 16px;                                                     // 16
+    --spacing-md: 20px;                                                     // 20
+    --spacing-lg: 24px;                                                     // 24
+    --spacing-xl: 32px;                                                     // 32
+    --spacing-xxl: 48px;                                                    // 48
+    --spacing-xxxl: 64px;                                                   // 64
+    --spacing-4xl: 72px;                                                    // 72
+    --spacing-5xl: 80px;                                                    // 80
+    --spacing-6xl: 96px;                                                    // 96
+    
+    --spacing-xs-fluid: clamp(0.25rem, calc(0.02rem + 0.65vw), 0.5rem);     // 8-4
+    --spacing-sm-fluid: clamp(0.5rem, calc(0.27rem + 0.65vw), 0.75rem);     // 12-8
+    --spacing-ms-fluid: clamp(0.75rem, calc(0.52rem + 0.65vw), 1rem);       // 16-12
+    --spacing-md-fluid: clamp(1rem, calc(0.77rem + 0.65vw), 1.25rem);       // 20-16
+    --spacing-lg-fluid: clamp(1.25rem, calc(1.02rem + 0.65vw), 1.5rem);     // 24-20
+    --spacing-xl-fluid: clamp(1.5rem, calc(1.03rem + 1.29vw), 2rem);        // 32-24
+    --spacing-xxl-fluid: clamp(2rem, calc(1.06rem + 2.58vw), 3rem);         // 48-32
+    --spacing-xxxl-fluid: clamp(2rem, calc(0.13rem + 5.16vw), 4rem);        // 64-32
+    --spacing-4xl-fluid: clamp(3rem, calc(1.6rem + 3.87vw), 4.5rem);        // 72-48
+    --spacing-5xl-fluid: clamp(4rem, calc(3.06rem + 2.58vw), 5rem);         // 80-64
+    --spacing-6xl-fluid: clamp(4.5rem, calc(3.1rem + 3.87vw), 6rem);        // 96-72
+
+    // Valores de border-radius
+    --radius-xs: 2px;
+    --radius-sm: 4px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --radius-full: 50%;
+
+    // Valores de shadows
+    --shadow-button: 0px 2px 0px 0px rgba(33, 36, 39, 0.02);
+    --shadow-default: 0px 1px 2px 0px rgba(0, 0, 0, 0.03), 0px 1px 6px -1px rgba(0, 0, 0, 0.02), 0px 2px 4px 0px rgba(0, 0, 0, 0.02);
+    --shadow-card: 0px 3px 10px 0px rgba(0, 0, 0, 0.12);
+    --shadow-modal: 0px 6px 16px 0px rgba(0, 0, 0, 0.08), 0px 3px 6px -4px rgba(0, 0, 0, 0.12), 0px 9px 28px 8px rgba(0, 0, 0, 0.05);
+
+    *, *::before, *::after{
+        box-sizing: border-box;
+    }
+    
+}

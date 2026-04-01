@@ -1,0 +1,121 @@
+// Declaración de variables para colores
+$color-primary-1: #D1E6E8;
+$color-primary-2: #8CD2DB;
+$color-primary-3: #63BECF;
+$color-primary-4: #3EAAC2;
+$color-primary-5: #0099CC;
+$color-primary-6: #007EA8;
+$color-primary-7: #005D82;
+$color-primary-8: #003F5C;
+$color-primary-9: #002336;
+$color-primary-10: #00090F;
+$color-emphasis-1: #FFF2E6;
+$color-emphasis-2: #FFCDA3;
+$color-emphasis-3: #FCB079;
+$color-emphasis-4: #F08B4D;
+$color-emphasis-5: #E36724;
+$color-emphasis-6: #D64300;
+$color-emphasis-7: #B03200;
+$color-emphasis-8: #8A2200;
+$color-emphasis-9: #631600;
+$color-emphasis-10: #3D0B00;
+$color-success-1: #F5F5D6;
+$color-success-2: #EBEBAD;
+$color-success-3: #E0E085;
+$color-success-4: #D6D65C;
+$color-success-5: #CCCC33;
+$color-success-6: #A3A329;
+$color-success-7: #7A7A1F;
+$color-success-8: #525214;
+$color-success-9: #29290A;
+$color-success-10: #141405;
+$color-error-1: #FFE5E5;
+$color-error-2: #FFCCCC;
+$color-error-3: #FF9999;
+$color-error-4: #FF6666;
+$color-error-5: #FF3333;
+$color-error-6: #CC0000;
+$color-error-7: #990000;
+$color-error-8: #660000;
+$color-error-9: #330000;
+$color-error-10: #1A0000;
+$color-warning-1: #FFFBE6;
+$color-warning-2: #FFF1B8;
+$color-warning-3: #FFE58F;
+$color-warning-4: #FFD666;
+$color-warning-5: #FFC53D;
+$color-warning-6: #FAAD14;
+$color-warning-7: #D48806;
+$color-warning-8: #AD6800;
+$color-warning-9: #874D00;
+$color-warning-10: #613400;
+$color-white: #FFFFFF;
+$color-black: rgb(33, 36, 39);
+$color-disabled: rgba(33, 36, 39, 0.04);
+$color-split: rgba(33, 36, 39, 0.06);
+$color-menu-text: rgba(33, 36, 39, 0.88);
+$color-grey-button: rgba(33, 36, 39, 0.15);
+$color-description: rgba(33, 36, 39, 0.45);
+$color-text-label: rgba(33, 36, 39, 0.65);
+$color-layout-grey: #F8F8F8;
+
+// Declaración del mapa de colores para crear las clases útiles
+$colors: (
+    "primary-1": $color-primary-1,
+    "primary-2": $color-primary-2,
+    "primary-3": $color-primary-3,
+    "primary-4": $color-primary-4,
+    "primary-5": $color-primary-5,
+    "primary-6": $color-primary-6,
+    "primary-7": $color-primary-7,
+    "primary-8": $color-primary-8,
+    "primary-9": $color-primary-9,
+    "primary-10": $color-primary-10,
+    "emphasis-1": $color-emphasis-1,
+    "emphasis-2": $color-emphasis-2,
+    "emphasis-3": $color-emphasis-3,
+    "emphasis-4": $color-emphasis-4,
+    "emphasis-5": $color-emphasis-5,
+    "emphasis-6": $color-emphasis-6,
+    "emphasis-7": $color-emphasis-7,
+    "emphasis-8": $color-emphasis-8,
+    "emphasis-9": $color-emphasis-9,
+    "emphasis-10": $color-emphasis-10,
+    "success-1": $color-success-1,
+    "success-2": $color-success-2,
+    "success-3": $color-success-3,
+    "success-4": $color-success-4,
+    "success-5": $color-success-5,
+    "success-6": $color-success-6,
+    "success-7": $color-success-7,
+    "success-8": $color-success-8,
+    "success-9": $color-success-9,
+    "success-10": $color-success-10,
+    "error-1": $color-error-1,
+    "error-2": $color-error-2,
+    "error-3": $color-error-3,
+    "error-4": $color-error-4,
+    "error-5": $color-error-5,
+    "error-6": $color-error-6,
+    "error-7": $color-error-7,
+    "error-8": $color-error-8,
+    "error-9": $color-error-9,
+    "error-10": $color-error-10,
+    "warning-1": $color-warning-1,
+    "warning-2": $color-warning-2,
+    "warning-3": $color-warning-3,
+    "warning-4": $color-warning-4,
+    "warning-5": $color-warning-5,
+    "warning-6": $color-warning-6,
+    "warning-7": $color-warning-7,
+    "warning-8": $color-warning-8,
+    "warning-9": $color-warning-9,
+    "warning-10": $color-warning-10,
+    "black": $color-black,
+    "white": $color-white,
+    "disabled": $color-disabled,
+    "split": $color-split,
+    "description": $color-description,
+    "text-label": $color-text-label,
+    "layout-grey": $color-layout-grey
+);

@@ -1,0 +1,36 @@
+:root{
+    body{
+        // Fixes Gutemberg
+        .wp-block-button:not(.is-style-outline) .wp-block-button__link:not(:hover):not(:active):not(.has-background),
+        .wp-block-button:not(.is-style-outline) .wp-block-button__link:not(:hover):not(:active):not(.has-text-color) {
+            background-color: transparent;      
+            color: $color-black;
+        }
+        .site .button:not(:hover):not(:active):not(.has-background), 
+        button:not(:hover):not(:active):not(.has-background), 
+        input[type=submit]:not(:hover):not(:active):not(.has-background), 
+        input[type=reset]:not(:hover):not(:active):not(.has-background), 
+        .wp-block-search .wp-block-search__button:not(:hover):not(:active):not(.has-background), 
+        .wp-block-button .wp-block-button__link:not(:hover):not(:active):not(.has-background), 
+        .wp-block-file a.wp-block-file__button:not(:hover):not(:active):not(.has-background){
+            background-color: transparent;
+            a{
+                color: $color-black;
+            }
+        }
+        .site .button{
+            margin: 0;
+            padding: 0;
+            border: 0;
+            a{
+                text-decoration: none;
+            }
+        }
+        // Button primary
+        .inner-form__submit,
+        .wp-block-button,
+        [class^=button]{
+            @include button-styles;
+        }
+    }
+}

@@ -1,0 +1,269 @@
+body{
+    input[type=text], input[type=email], input[type=url], input[type=password], input[type=search], input[type=number], input[type=tel], input[type=date], input[type=month], input[type=week], input[type=time], input[type=datetime], input[type=datetime-local], input[type=color], .site textarea{
+        border: none;
+    }
+    .site {
+        // PARA QUE LOS ESTILOS DEL GRID FUNCIONEN HAY QUE QUITAR LOS <p> QUE GENERA CF7
+        // .wpcf7-form {
+            .inner-form {
+                @include row-gap(lg);
+                display: flex;
+                flex-wrap: wrap;
+                margin-bottom: 0;
+    
+                label, span, p {
+                    font-weight: 400;
+                    margin: 0;
+                }
+                &>label {
+                    font-size: 16px;
+                    font-weight: 600;
+                }
+                .col-2 { width: 16.66%; } 
+                .col-3 { width: 25%; } 
+                .col-4 { width: 33.333%; } 
+                .col-5 { width: 41.666%; } 
+                .col-6 { width: 50%; } 
+                .col-7 { width: 58.333%; } 
+                .col-8 { width: 66.666%; } 
+                .col-9 { width: 75%; } 
+                .col-12 { width: 100%; }
+                .col-2, .col-3, .col-4, .col-5, .col-6, .col-8, .col-9, .col-12 {
+                    padding: 0 calc(var(--spacing-ms) / 2);
+                    @media screen and (max-width: 959px) {
+                        width: 100%;
+                    }
+                }
+                .col-md-2 { @media screen and (max-width: 959px) { width: 16.66%; } } 
+                .col-md-3 { @media screen and (max-width: 959px) { width: 25%; } }
+                .col-md-4 { @media screen and (max-width: 959px) { width: 33.333%; } }
+                .col-md-5 { @media screen and (max-width: 959px) { width: 41.666%; } }
+                .col-md-6 { @media screen and (max-width: 959px) { width: 50%; } }
+                .col-md-7 { @media screen and (max-width: 959px) { width: 58.333%; } }
+                .col-md-8 { @media screen and (max-width: 959px) { width: 66.666%; } }
+                .col-md-9 { @media screen and (max-width: 959px) { width: 75%; } }
+                .col-md-12 { @media screen and (max-width: 959px) { width: 100%; } }
+    
+                hr {
+                    background-color: $color-black;
+                    margin: auto;
+                    width: calc(100% - var(--spacing-ms));
+                }
+                
+                .wpcf7-checkbox{
+                    @include gap(xs);
+                    flex-wrap: wrap;
+                    display: flex;
+                    align-items: flex-start;
+                    align-self: stretch;
+                    padding: 0 10px 10px 10px;
+                    .wpcf7-list-item{
+                        @include gap(xs);
+                        align-items: center;
+                        display: flex;
+                        input[type="checkbox"] {
+                            border-radius: 50%;
+                            height: 14px;
+                            width: 14px;
+                        }
+                        .wpcf7-list-item-label{
+                            font-size: var(--fz-s);
+                        }
+                    }
+                }
+                &__submit {
+                    &--center {
+                        text-align: center;
+                    }
+                    &--right {
+                        text-align: right;
+                    }
+                    @media screen and (max-width: 480px) {
+                        input {
+                            width: 100%;
+                        }
+                    }
+                    input {
+                        padding-bottom: 10px;
+                        padding-top: 10px;
+                        width: 100%;
+                    }
+                }
+            }
+    
+    
+            // MENSAJES DE RESPUESTA
+            .wpcf7-response-output{
+                border: none!important;
+                margin: 0!important;
+                padding: 20px 0 0!important;
+            }
+            &.invalid{
+                .wpcf7-response-output{
+                    color: $color-error-5;
+                }
+            }
+            &.sent{
+                .wpcf7-response-output{
+                    color: $color-black;
+                }
+            }
+    
+    
+            // ESTILOS GLOBALES INPUTS
+            input[type=text], 
+            input[type=email],
+            input[type=url], 
+            input[type=password], 
+            input[type=search], 
+            input[type=number], 
+            input[type=tel], 
+            input[type=date], 
+            input[type=month], 
+            input[type=week], 
+            input[type=time], 
+            input[type=datetime], 
+            input[type=datetime-local], 
+            input[type=color], 
+            input:not([type=submit]):not([type=checkbox]),
+            textarea,
+            select{
+                background-color: $color-white;
+                color: $color-black;
+                @include fz(lg);
+                border: 1px solid rgba(33, 36, 39, 0.15);
+                border-radius: 6px;
+                box-shadow: none;
+                line-height: 1.3;
+                margin: 0;
+                margin-top: 8px;
+                padding: 5px 12px;
+                width: 100%;
+                &:focus-visible, &:focus{
+                    background-color: $color-white;
+                    color: $color-black;
+                    outline: none;
+                }
+                &:-internal-autofill-selected {
+                    background-color: transparent;
+                }
+                &::placeholder {
+                    color: rgba(33, 36, 39, 0.35);
+                    @include fz(lg);
+                }
+                &::-webkit-input-placeholder {
+                    color: rgba(33, 36, 39, 0.35);
+                    @include fz(lg);
+                }
+                &.disabled{
+                    pointer-events: none;
+                    background-color: rgba(33, 36, 39, 0.04);
+                    color: rgba(33, 36, 39, 0.35);
+                    filter: grayscale(100%) brightness(1.5);
+                }
+            }
+            .wpcf7-acceptance {
+                .wpcf7-list-item {
+                    width: 100%;
+                }
+                label {
+                    @include gap(xs);
+                    display: flex;
+                    flex-wrap: wrap;
+                    input[type=checkbox]{
+                        background-color: $color-white;
+                        border: 1px solid rgba(33, 36, 39, 0.15);
+                        border-radius: 4px;
+                        margin: 0;
+                        margin-top: 6px;
+                        appearance: none !important;
+                        -webkit-appearance: none!important;
+                        display: block;
+                        width: 14px;
+                        height: 14px;
+                        overflow: hidden;
+                        position: relative;
+                        transition: all .3s ease-in-out;
+                        &::before{
+                            transition: all .1s ease-in-out;
+                            content: '';
+                        }
+                        &:focus-visible, &:focus{
+                            outline: none;
+                        }
+                        &:checked{
+                            background-color: $color-primary-6;
+                            outline-offset: none;
+                            outline: none;
+                            &::after {
+                                background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTQiIHZpZXdCb3g9IjAgMCAxNCAxNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IiB0aWNrIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTMuMTkwNDQgNy4yNDE1M0MzLjE0NTU1IDcuMjA1NjQgMy4wOTQwMyA3LjE3ODk1IDMuMDM4ODIgNy4xNjI5N0MyLjk4MzYxIDcuMTQ2OTkgMi45MjU4IDcuMTQyMDQgMi44Njg2OCA3LjE0ODQxQzIuODExNTYgNy4xNTQ3NyAyLjc1NjI1IDcuMTcyMzIgMi43MDU5MiA3LjIwMDA2QzIuNjU1NTggNy4yMjc4IDIuNjExMiA3LjI2NTE4IDIuNTc1MzEgNy4zMTAwN0MyLjUwMjgzIDcuNDAwNzMgMi40NjkzMyA3LjUxNjQ3IDIuNDgyMTkgNy42MzE4M0MyLjQ5NTA0IDcuNzQ3MTkgMi41NTMxOSA3Ljg1MjcyIDIuNjQzODUgNy45MjUyTDMuMTkwNDQgNy4yNDE1M1pNMTEuNDExNCA0LjM3MzI4QzExLjQ4MTQgNC4yODYwMiAxMS41MTUzIDQuMTc1MjYgMTEuNTA2MiA0LjA2Mzc1QzExLjQ5NyAzLjk1MjI1IDExLjQ0NTUgMy44NDg0OSAxMS4zNjIyIDMuNzczNzlDMTEuMjc4OSAzLjY5OTA5IDExLjE3MDIgMy42NTkxNCAxMS4wNTg0IDMuNjYyMTVDMTAuOTQ2NSAzLjY2NTE1IDEwLjg0MDEgMy43MTA4OSAxMC43NjA5IDMuNzg5OTVMMTEuNDExNCA0LjM3MzI4Wk0yLjY0Mzg1IDcuOTI1Mkw0LjcwMDY5IDkuNTcwNzhMNS4yNDcyNyA4Ljg4NzdMMy4xOTA0NCA3LjI0MTUzTDIuNjQzODUgNy45MjUyWk02Ljg5NTE5IDkuMzkxMTJMMTEuNDA5IDQuMzc0NDVMMTAuNzU4NiAzLjc5MTEyTDYuMjQ0NzcgOC44MDc3OEw2Ljg5NTE5IDkuMzkxMTJaTTQuNzAwNjkgOS41NzA3OEM1LjAyMDM0IDkuODI2NDggNS40MjU2NSA5Ljk1MDMgNS44MzM2MyA5LjkxNjlDNi4yNDE2IDkuODgzNSA2LjYyMTM4IDkuNjk1NCA2Ljg5NTE5IDkuMzkxMTJMNi4yNDQ3NyA4LjgwNzc4QzYuMTIwMzEgOC45NDYwOSA1Ljk0NzY5IDkuMDMxNTkgNS43NjIyNCA5LjA0Njc3QzUuNTc2OCA5LjA2MTk2IDUuMzkyNTcgOS4wMDU2NyA1LjI0NzI3IDguODg5NDVMNC43MDA2OSA5LjU3MDc4WiIgZmlsbD0id2hpdGUiLz4KPC9nPgo8L3N2Zz4K);
+                                background-position: center;
+                                background-repeat: no-repeat;
+                                background-size: auto;
+                                border: none;
+                                height: 12px;
+                                left: 0;
+                                top: 0;
+                                transform: rotate(0);
+                                width: 12px;
+                            }
+                        }
+                    }
+                    .wpcf7-list-item-label {
+                        @include fz(normal);
+                        width: calc(100% - 16px - 8px); // 100% - ancho check - espacio entre el check
+                        * {
+                            @include fz(normal);
+                        }
+                        a {
+                            color: $color-primary-6;
+                            text-decoration: underline;
+                        }
+                    }
+                }
+            }
+            input{
+                &:-webkit-autofill,&:-internal-autofill-selected{
+                    appearance: none;
+                    -webkit-text-fill-color: black;
+                    color: transparent!important;
+                    transition: background-color 5000s ease-in-out 0s;
+                }
+            }
+            select {
+                background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IiBkaXJlY3Rpb24tZG93biAyIj4KPHBhdGggaWQ9IlZlY3RvciIgZD0iTTcuNDY4NzYgOS40MTM5N0M3LjMxMzM0IDkuMjg5NzEgNy4xMTQ5MyA5LjIzMjI5IDYuOTE3MTggOS4yNTQzMkM2LjcxOTQyIDkuMjc2MzYgNi41Mzg1MiA5LjM3NjA1IDYuNDE0MjYgOS41MzE0N0M2LjI5MDAxIDkuNjg2ODggNi4yMzI1OCA5Ljg4NTI5IDYuMjU0NjIgMTAuMDgzMUM2LjI3NjY1IDEwLjI4MDggNi4zNzYzNCAxMC40NjE3IDYuNTMxNzYgMTAuNTg2TDcuNDY4NzYgOS40MTM5N1pNMTEuOTk5OCAxNEwxMS41MzA4IDE0LjU4NkMxMS42NjM3IDE0LjY5MjMgMTEuODI5IDE0Ljc1MDMgMTEuOTk5MyAxNC43NTAzQzEyLjE2OTYgMTQuNzUwMyAxMi4zMzQ4IDE0LjY5MjMgMTIuNDY3OCAxNC41ODZMMTEuOTk5OCAxNFpNMTcuNDY3OCAxMC41ODZDMTcuNTQ2IDEwLjUyNSAxNy42MTE0IDEwLjQ0OSAxNy42NjAyIDEwLjM2MjZDMTcuNzA4OSAxMC4yNzYxIDE3Ljc0IDEwLjE4MDggMTcuNzUxNiAxMC4wODIzQzE3Ljc2MzIgOS45ODM3MSAxNy43NTUyIDkuODgzODIgMTcuNzI3OSA5Ljc4ODRDMTcuNzAwNyA5LjY5Mjk3IDE3LjY1NDcgOS42MDM5IDE3LjU5MjggOS41MjYzNUMxNy41MzA5IDkuNDQ4OCAxNy40NTQyIDkuMzg0MzIgMTcuMzY3MSA5LjMzNjYzQzE3LjI4MDEgOS4yODg5NSAxNy4xODQ0IDkuMjU5MDEgMTcuMDg1NyA5LjI0ODU2QzE2Ljk4NzEgOS4yMzgxIDE2Ljg4NzMgOS4yNDczNCAxNi43OTIyIDkuMjc1NzNDMTYuNjk3MSA5LjMwNDEzIDE2LjYwODYgOS4zNTExMSAxNi41MzE4IDkuNDEzOTdMMTcuNDY3OCAxMC41ODZaTTYuNTMwNzYgMTAuNTg2TDExLjUzMDggMTQuNTg2TDEyLjQ2NzggMTMuNDE1TDcuNDY3NzYgOS40MTQ5N0w2LjUzMDc2IDEwLjU4NlpNMTIuNDY3OCAxNC41ODZMMTcuNDY3OCAxMC41ODZMMTYuNTMxOCA5LjQxMzk3TDExLjUzMTggMTMuNDE0TDEyLjQ2NzggMTQuNTg2WiIgZmlsbD0iIzAwN0VBOCIvPgo8L2c+Cjwvc3ZnPgo=');
+                background-position: right 12px center;
+            }
+            textarea{
+                height: 101px;
+            }
+            .wpcf7-not-valid-tip{
+                color: $color-error-5;
+                @include fz(sm);
+                width: 100%;
+            }
+            .wpcf7-spinner{
+                display: block;
+                margin: auto;
+            }
+        // }
+    }
+}
+
+:root body .inner-form__submit.primary span.wpcf7-spinner{
+    background-color: transparent !important;
+    border: 1px solid transparent !important;
+    box-shadow: none;
+    display: none;
+    &::before{
+        content: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAyMCAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlNwaW5uZXIiPgo8Y2lyY2xlIGlkPSJpdGVtIiBvcGFjaXR5PSIwLjUiIGN4PSI0IiBjeT0iNCIgcj0iNCIgZmlsbD0iIzAwN0VBOCIvPgo8Y2lyY2xlIGlkPSJpdGVtXzIiIGN4PSI0IiBjeT0iMTYiIHI9IjQiIGZpbGw9IiMwMDdFQTgiLz4KPGNpcmNsZSBpZD0iaXRlbV8zIiBvcGFjaXR5PSIwLjMiIGN4PSIxNiIgY3k9IjQiIHI9IjQiIGZpbGw9IiMwMDdFQTgiLz4KPGNpcmNsZSBpZD0iaXRlbV80IiBvcGFjaXR5PSIwLjYiIGN4PSIxNiIgY3k9IjE2IiByPSI0IiBmaWxsPSIjMDA3RUE4Ii8+CjwvZz4KPC9zdmc+Cg==');
+        top: 10px;
+        left: unset;
+        width: 20px;
+        height: 20px;
+        transform-origin: center;
+    }
+}
+:root body .submitting .inner-form__submit.primary span.wpcf7-spinner{
+    display: block;
+}

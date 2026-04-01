@@ -1,0 +1,148 @@
+{
+    "key": "group_6759ac82c3ec7",
+    "title": "Actualidad",
+    "fields": [
+        {
+            "key": "field_6759ac836b731",
+            "label": "Centros FP",
+            "name": "centros_fp",
+            "aria-label": "",
+            "type": "group",
+            "instructions": "Mostrar\/Ocultar tabs de bloque últimas noticias",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "layout": "block",
+            "sub_fields": [
+                {
+                    "key": "field_6759ada96b733",
+                    "label": "Últimas noticias",
+                    "name": "ultimas_noticias",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 1,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "Mostrar",
+                    "ui_off_text": "Ocultar",
+                    "ui": 1
+                },
+                {
+                    "key": "field_6759add96b734",
+                    "label": "FP Madrid",
+                    "name": "fp_madrid",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "Mostrar",
+                    "ui_off_text": "Ocultar",
+                    "ui": 1
+                },
+                {
+                    "key": "field_6759adea6b735",
+                    "label": "FP Sevilla",
+                    "name": "fp_sevilla",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "Mostrar",
+                    "ui_off_text": "Ocultar",
+                    "ui": 1
+                },
+                {
+                    "key": "field_6759adf46b736",
+                    "label": "FP Valencia",
+                    "name": "fp_valencia",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "Mostrar",
+                    "ui_off_text": "Ocultar",
+                    "ui": 1
+                },
+                {
+                    "key": "field_6759ae006b737",
+                    "label": "FP Castellón",
+                    "name": "fp_castellon",
+                    "aria-label": "",
+                    "type": "true_false",
+                    "instructions": "",
+                    "required": 0,
+                    "conditional_logic": 0,
+                    "wrapper": {
+                        "width": "",
+                        "class": "",
+                        "id": ""
+                    },
+                    "message": "",
+                    "default_value": 0,
+                    "allow_in_bindings": 0,
+                    "ui_on_text": "Mostrar",
+                    "ui_off_text": "Ocultar",
+                    "ui": 1
+                }
+            ]
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "acf\/actualidad-list"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1737650283
+}

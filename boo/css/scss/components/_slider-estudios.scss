@@ -1,0 +1,99 @@
+.s-sliders-estudios, .swiper-estudios{
+    position: relative;
+    @media (max-width:767px) {
+        overflow: hidden!important;
+    }
+    .swiper-button-lock{
+        display: block;
+    }
+    & > .section_wrapper {
+        padding-right: 0!important;
+    }
+    .estudios_wrapper {
+        display: none;
+        // overflow: hidden;
+        &.visible{
+            display: block;
+        }
+        
+        // .swiper-buttons{
+        // }
+    }
+    .swiper-container{
+        overflow: hidden;
+        // padding: 0 10px 10px 10px;
+        @media (max-width:767px) {
+            // width: 90%;
+            // overflow: visible;
+            width: 78vw;
+            overflow: visible!important;
+        }
+    }
+    &__button-prev, &__button-next{
+        position: absolute;
+        top: 50%;
+        z-index: $z-indexXS;
+        cursor: pointer;
+        width: auto;
+        svg{
+            flex-shrink: 0;
+        }
+        &::after{
+            content: none;
+        }
+        &:focus-visible{
+            outline: none;
+        }
+        &.swiper-button-disabled{
+            // pointer-events: all!important;
+            svg{
+                rect{
+                    fill:#212427;
+                    fill-opacity:0.04;
+                }
+                path{
+                    fill:#212427; 
+                    fill-opacity:0.35;
+                }
+            }
+        }
+    }
+    &__button-prev{
+        left: auto;
+        right: 102%;
+        @media (max-width:767px) {
+            display: none;
+        }
+    }
+    &__button-next{
+        left: 102%;
+        right: auto;
+        @media (max-width:767px) {
+            display: none;
+        }
+    }
+    &__pagination{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        height: 16px;
+        @include mt(ms);
+        .swiper-pagination-bullet {
+            width: 10px;
+            height: 10px;
+            // background-color: $color-primary-1;
+            background-color: $color-black;
+            margin: 0!important;
+            transition: all .1s ease-in-out;
+            &-active{
+                width: 16px;
+                height: 16px;
+                background-color: $color-primary-6;
+                transition: all .1s ease-in-out;
+            }
+        }
+        
+    }
+}

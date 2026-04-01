@@ -1,0 +1,90 @@
+// /* root */
+// @import "./base/root";
+
+// /* Base */
+// @import "./base/colors";
+// @import "./base/fonts";
+// @import "./base/text";
+// @import "./base/radius";
+// @import "./base/spacings";
+// @import "./base/shadows";
+
+// /* Utils */
+// @import "./utils/mixins";
+// @import "./utils/variables";
+
+// /* Layout */
+// @import "./layout/grid";
+// @import "./layout/menu";
+
+
+// /* Componentes */
+// @import "./components/buttons";
+
+// /* Theme */
+// @import "./theme/global";
+
+// // CEU - ONE WEB
+
+
+// /* Pages */
+// // @import "./pages/home";
+
+/* root */
+@import "./base/root";
+
+/* Base */
+@import "./base/colors";
+@import "./base/fonts";
+@import "./base/media-queries";
+@import "./base/radius";
+@import "./base/shadows";
+@import "./base/spacings";
+@import "./base/z-index";
+
+/* Utils */
+@import "./utils/mixins";
+@import "./utils/functions";
+@import "./utils/helpers";
+
+/* typography */
+@import "./base/typography";
+
+/* Layout */
+@import "./layout/grid";
+@import "./layout/form";
+@import "./layout/menu";
+@import "./layout/footer";
+
+/* Componentes */
+@import "./components/buttons";
+@import "./components/card";
+@import "./components/hero-banner";
+@import "./components/main-slider";
+@import "./components/slider-estudios";
+@import "./components/video-banner";
+@import "./components/content-data";
+@import "./components/testimonial";
+@import "./components/content-banner";
+@import "./components/searcher";
+@import "./components/image-gallery";
+@import "./components/campus-asignaturas";
+@import "./components/last-new-menu";
+@import "./components/plan-estudios";
+
+
+/* Theme */
+@import "./theme/global";
+
+// CEU - ONE WEB
+
+
+/* Pages */
+// @import "./pages/home";
+@import "./pages/home";
+@import "./pages/err404";
+@import "./pages/posts";
+@import "./pages/search";
+@import "./pages/curso-campus";
+@import "./pages/single-page";
+@import "./pages/becas-ayudas";

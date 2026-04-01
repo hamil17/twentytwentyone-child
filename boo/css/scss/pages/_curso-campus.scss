@@ -1,0 +1,209 @@
+.page-template-page-curso-campus{
+    .s-informacion-curso{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        @include gap(lg);
+        @media (max-width: 767px){
+            grid-template-columns: repeat(2, 1fr);
+        }
+        .item{
+            display: flex;
+            flex-direction: column;
+            @include gap(xs);
+            .label{
+                @include fz(lg);
+                font-weight: 700;
+            }
+            .value, .value ~ p{
+                line-height: 26px;
+                color: $color-text-label;
+            }
+        }
+    }
+
+
+}
+
+.admision > div > p {
+    color: $color-text-label;
+    margin-top: 16px !important;
+}
+
+
+.donde-estamos-content.visible{
+    display: flex !important; 
+    // padding-left: 0 !important;
+    // padding-right: 0 !important;
+     gap: 24px !important;
+}
+
+.donde-estamos-content{
+    a{
+        font-size: 12px;
+    }
+    p{
+        font-size: 12px;
+    }
+}
+
+.contenedor-grados-relacionados{
+    overflow: hidden !important;
+}
+
+.flechas-visibles{
+    overflow: visible !important;
+}
+.grados-relacionados{
+    .s-sliders-estudios, .swiper-estudios{
+        &__button-prev, &__button-next{
+            position: absolute;
+            top: 50%;
+            z-index: $z-indexXS;
+            cursor: pointer;
+            width: auto;
+            svg{
+                flex-shrink: 0;
+            }
+            &::after{
+                content: none;
+            }
+            &:focus-visible{
+                outline: none;
+            }
+            &.swiper-button-disabled{
+                // pointer-events: all!important;
+                svg{
+                    rect{
+                        fill:#212427;
+                        fill-opacity:0.04;
+                    }
+                    path{
+                        fill:#212427; 
+                        fill-opacity:0.35;
+                    }
+                }
+            }
+        }
+        &__button-prev{
+            left: auto;
+            right: 102%;
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+        &__button-next{
+            left: 102%;
+            right: auto;
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+        &__pagination{
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            height: 16px;
+            @include mt(ms);
+            .swiper-pagination-bullet {
+                width: 10px;
+                height: 10px;
+                // background-color: $color-primary-1;
+                background-color: $color-black;
+                margin: 0!important;
+                transition: all .1s ease-in-out;
+                &-active{
+                    width: 16px;
+                    height: 16px;
+                    background-color: $color-primary-6;
+                    transition: all .1s ease-in-out;
+                }
+            }
+            
+        }
+    }
+}
+
+.contenedor-ultimas-noticias{
+    overflow: hidden !important;
+}
+.ultimas-noticias{
+    .s-sliders-ultimas, .swiper-ultimas{
+        &__button-prev, &__button-next{
+            position: absolute;
+            top: 50%;
+            z-index: $z-indexXS;
+            cursor: pointer;
+            width: auto;
+            svg{
+                flex-shrink: 0;
+            }
+            &::after{
+                content: none;
+            }
+            &:focus-visible{
+                outline: none;
+            }
+            &.swiper-button-disabled{
+                // pointer-events: all!important;
+                svg{
+                    rect{
+                        fill:#212427;
+                        fill-opacity:0.04;
+                    }
+                    path{
+                        fill:#212427; 
+                        fill-opacity:0.35;
+                    }
+                }
+            }
+        }
+        &__button-prev{
+            left: auto;
+            right: 102%;
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+        &__button-next{
+            left: 102%;
+            right: auto;
+            @media (max-width:767px) {
+                display: none;
+            }
+        }
+        &__pagination{
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            height: 16px;
+            @include mt(ms);
+            .swiper-pagination-bullet {
+                width: 10px;
+                height: 10px;
+                // background-color: $color-primary-1;
+                background-color: $color-black;
+                margin: 0!important;
+                transition: all .1s ease-in-out;
+                &-active{
+                    width: 16px;
+                    height: 16px;
+                    background-color: $color-primary-6;
+                    transition: all .1s ease-in-out;
+                }
+            }
+            
+        }
+    }
+}
+
+.campus-block_container a h3{
+    color: #212427; 
+}
+
+
+
+
